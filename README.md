@@ -1,2 +1,2 @@
 # cpp
-footprints of learnig c++
+footprints of learnig (pure) c++
