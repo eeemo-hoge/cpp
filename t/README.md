@@ -7,3 +7,6 @@ A project to learn pure(AIed) c++.
 
 ## ?? 
 - Just move forward.
+
+## Progress
+day 9 | 1117 started to write a text editor ?
